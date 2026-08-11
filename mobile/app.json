@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "RoamVPN",
+    "slug": "roamvpn",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#070b14",
+    "android": {
+      "package": "app.roamvpn.mobile",
+      "minSdkVersion": 24
+    },
+    "ios": {
+      "bundleIdentifier": "app.roamvpn.mobile"
+    }
+  }
+}

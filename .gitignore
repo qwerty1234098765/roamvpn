@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# desktop build outputs (electron-builder)
+desktop/dist/
+desktop/out/
+desktop/release/
+
+# mobile native builds (expo prebuild)
+mobile/android/
+mobile/ios/
+
+# logs
+*.log
+*.log.*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# secrets & local data (never commit real keys)
+*.key
+*.pem
+.env
+.env.local

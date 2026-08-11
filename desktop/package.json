@@ -1,0 +1,33 @@
+{
+  "name": "roamvpn-desktop",
+  "productName": "RoamVPN",
+  "version": "0.1.0",
+  "description": "RoamVPN desktop client — the internet of every country",
+  "main": "main.js",
+  "author": "RoamVPN",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^31.3.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "app.roamvpn.desktop",
+    "productName": "RoamVPN",
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**/*",
+      "renderer/**/*"
+    ],
+    "win": { "target": "nsis", "requestedExecutionLevel": "requireAdministrator" },
+    "mac": { "target": "dmg", "category": "public.app-category.utilities" },
+    "linux": { "target": ["AppImage", "deb"], "category": "Network" }
+  }
+}
